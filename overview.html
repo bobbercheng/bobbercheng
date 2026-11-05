@@ -188,12 +188,15 @@
             border-radius: 10px;
             background: rgba(5, 5, 21, 0.6);
             min-width: 0;
+            container-type: inline-size;
         }
 
         .metric .value {
             color: var(--primary-color);
             font-family: 'Orbitron', sans-serif;
             font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+            /* Shrinks only when a narrow tile can't hold a figure like 82.55%. */
+            font-size: min(clamp(1.6rem, 3.5vw, 2.2rem), 21cqi);
             line-height: 1.2;
         }
 
@@ -365,18 +368,18 @@
                     <h2 id="s3">Traction</h2>
                 </div>
                 <div class="slide-body">
-                    <p class="lead">#1 on the closed-source LLM track of the Lean Refactor Arena's public warm-up leaderboard.</p>
+                    <p class="lead">#1 on the open-source LLM track of the Lean Refactor Arena's final benchmark (provisional, pending organizer reproduction).</p>
                     <div class="metrics" role="list">
                         <div class="metric" role="listitem">
-                            <div class="value">93.02</div>
-                            <div class="label">Combined score, ranked #1 (entry "Vexorium-Agent")</div>
+                            <div class="value">82.55%</div>
+                            <div class="label">Combined score, ranked #1 of 13 (entry "Vexorium")</div>
                         </div>
                         <div class="metric" role="listitem">
-                            <div class="value">88.7%</div>
+                            <div class="value">65.6%</div>
                             <div class="label">Shorter than the benchmark's long reference proofs, on average</div>
                         </div>
                         <div class="metric" role="listitem">
-                            <div class="value">90.4%</div>
+                            <div class="value">82.06%</div>
                             <div class="label">Less checking work (heartbeats) than the references, on average</div>
                         </div>
                         <div class="metric" role="listitem">
@@ -384,12 +387,11 @@
                             <div class="label">Of proofs compile on every listed Lean version</div>
                         </div>
                     </div>
-                    <p class="muted">As of October 20, 2026, on the 15 public warm-up problems (three each from Strata, PhysLib, CSLib, ArkLib and
-                        PutnamBench). The Arena is the competition of the AI for Verifiable Coding (VeriCodeGen) workshop at NeurIPS 2026; the full
-                        50-problem benchmark opens November 1, when the leaderboard is refreshed, and final results are announced November 22.
-                        The warm-up board accepts any method: our 93.02 entry is a development portfolio built from many runs and is not limited
-                        to the track's US$3-per-problem budget. Final rankings come from the organizers' reproduction of the top entries'
-                        submitted code under that budget.</p>
+                    <p class="muted">As of November 5, 2026, on the 60 final benchmark problems, drawn from Strata, PhysLib, CSLib, ArkLib, LeanPool
+                        and PutnamBench. The Arena is the competition of the AI for Verifiable Coding (VeriCodeGen) workshop at NeurIPS 2026. Proof
+                        and code submissions closed November 3, and winners are announced November 22. The ranking is provisional: organizers will
+                        re-run the top entries, and an entry that cannot be reproduced within the track's limits (at most 4× A100 80 GB GPUs and
+                        48 hours for the full benchmark) can be removed from the ranking.</p>
                     <ul>
                         <li><strong>Research:</strong> "The Verification Gap: Auditing Proof Progress and Repair on IMO 2026", accepted at the
                             MATH-AI 2026 workshop at NeurIPS 2026.</li>
@@ -417,8 +419,7 @@
                         <li>Model calls are budgeted per problem.</li>
                         <li>The same harness runs frontier API models or self-hosted open-weight models, so the cost can be chosen per task.</li>
                     </ul>
-                    <p class="muted">Code, reproduction steps and our technical report will be published after the competition:
-                        <a href="https://github.com/bobbercheng/vexorium-lean-refactor">github.com/bobbercheng/vexorium-lean-refactor</a>.</p>
+                    <p class="muted">Code, reproduction steps and our technical report will be published after the competition.</p>
                 </div>
             </section>
 
@@ -458,8 +459,8 @@
                 </div>
                 <div class="slide-body">
                     <ul>
-                        <li><strong>November 2026:</strong> final runs on the Arena's full 50-problem benchmark; technical report and code release
-                            after the competition.</li>
+                        <li><strong>November 2026:</strong> Arena winners announced November 22, after organizers reproduce the top entries on the
+                            60-problem final benchmark; technical report and code release after the competition.</li>
                         <li><strong>December 2026:</strong> presenting the Verification Gap paper at the MATH-AI workshop, NeurIPS 2026.</li>
                         <li><strong>Next:</strong> pilots of the proof refactoring agent with teams that maintain Lean projects, and early access
                             to the market research agent.</li>
@@ -492,7 +493,7 @@
                 <a href="./overview.html">Overview</a>
                 <a href="mailto:J.Yang@vexorium.net">Contact</a>
             </nav>
-            <p>&copy; 2026 Vexorium Technologies Inc. Leaderboard figures as of October 20, 2026.</p>
+            <p>&copy; 2026 Vexorium Technologies Inc. Leaderboard figures as of November 5, 2026.</p>
         </div>
     </footer>
 

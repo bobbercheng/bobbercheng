@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Data policy · Vexorium</title>
+    <meta name="description" content="How Vexorium handles prompts and answers sent to its inference API: no logging, no storage, no training.">
+    <link rel="canonical" href="https://www.vexorium.net/data-policy.html">
+    <link rel="icon" type="image/png" href="./vexorium-logo.png">
+    <link rel="preload" href="./fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./site.css">
+    <link rel="stylesheet" href="./legal.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container site-bar">
+            <a class="site-logo" href="./" aria-label="Vexorium home"><img class="site-logo-mark" src="./vexorium-mark.svg" alt="" width="36" height="36"><span class="site-logo-text">Vexorium</span></a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="./#research">Research</a>
+                <a href="./overview.html">Overview</a>
+                <a class="site-contact" href="mailto:J.Yang@vexorium.net">Contact<span class="site-contact-extra">&nbsp;us</span></a>
+            </nav>
+        </div>
+        <nav class="page-nav" aria-label="On this page">
+            <div class="container page-nav-inner">
+                <span class="page-nav-label">On this page</span>
+                <ul class="page-nav-links">
+                    <li><a href="#short">In short</a></li>
+                    <li><a href="#scope">Scope</a></li>
+                    <li><a href="#retention">Zero retention</a></li>
+                    <li><a href="#cache">Prompt cache</a></li>
+                    <li><a href="#training">No training</a></li>
+                    <li><a href="#disclosure">No disclosure</a></li>
+                    <li><a href="#metadata">Metadata</a></li>
+                    <li><a href="#where">Where requests go</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a class="to-top" href="#top">Top <span aria-hidden="true">&nbsp;↑</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="legal">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="./">Home</a></li>
+                    <li><span aria-current="page">Data policy</span></li>
+                </ol>
+            </nav>
+            <h1>Data policy</h1>
+            <div class="promise">
+                <p class="promise-title">Zero data retention</p>
+                <p>We don't store your prompts or the answers. We process them in memory and discard them when the request ends.</p>
+                <p class="promise-more">We don't log them and we don't train on them. Only the prompt cache can stay longer, and it is in memory only too.</p>
+            </div>
+            <p class="effective">Published December 30, 2026 · Vexorium Technologies Inc., Oakville, Ontario, Canada</p>
+            <p class="notice"><strong>The inference API isn't open yet.</strong> This page describes how we handle requests from its first day. Before that day we add the companies that host it and how long we keep request metadata.</p>
+            <div class="sheet">
+                <section id="short" aria-labelledby="short-title">
+                    <h2 id="short-title">In short</h2>
+                    <table>
+                        <tbody>
+                            <tr><th scope="row">Do we log prompts or answers?</th><td>No.</td></tr>
+                            <tr><th scope="row">How long do we keep them?</th><td>Only in memory, while we produce the answer. Then we discard them. Only the prompt cache can stay longer.</td></tr>
+                            <tr><th scope="row">Do we train on them?</th><td>No.</td></tr>
+                            <tr><th scope="row">Is there a prompt cache?</th><td>Yes, in memory only. We don't write it to disk.</td></tr>
+                            <tr><th scope="row">What do we keep?</th><td>Request metadata, such as token counts, times and status. See <a href="#metadata">What we keep</a>.</td></tr>
+                            <tr><th scope="row">Who else handles requests?</th><td>The companies whose machines we use, listed under <a href="#where">Where requests go</a>.</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+                <section id="scope" aria-labelledby="scope-title">
+                    <h2 id="scope-title">What this page covers</h2>
+                    <p>This page covers our inference API: an OpenAI-compatible service that runs open-weight models and that we plan to offer through OpenRouter. The <a href="./inference.html#models">inference page</a> lists the models.</p>
+                    <p>We use two terms:</p>
+                    <ul>
+                        <li><strong>Request content</strong> is everything you send to the model and everything it sends back: prompts, messages, images, files, tool definitions and answers. A log that holds any of this would be request content too.</li>
+                        <li><strong>Request metadata</strong> is information about a request that doesn't include its content, such as the number of tokens and the time it took.</li>
+                    </ul>
+                    <p>Our website and email are covered by the <a href="./privacy-policy.html">privacy policy</a>.</p>
+                </section>
+                <section id="retention" aria-labelledby="retention-title">
+                    <h2 id="retention-title">Zero data retention</h2>
+                    <p>We hold request content in memory to produce the answer. When the request ends, we discard it, except for what stays in the prompt cache described below. We don't write request content to a disk, a database, a log, a crash report or a backup.</p>
+                    <p>We keep no record of the content of past requests. So we can't look it up, correct it or hand it over.</p>
+                    <p>This is our own practice. The machines that run the model belong to another company. Before the API opens, we name that company under <a href="#where">Where requests go</a> and state what it has agreed to about logging, storage, training and access.</p>
+                </section>
+                <section id="cache" aria-labelledby="cache-title">
+                    <h2 id="cache-title">Prompt cache</h2>
+                    <p>Many requests begin with the same text, for example the earlier turns of a conversation. So the model server keeps working data from earlier requests in memory: the model's working state for text and pictures it has read and for answers it has written, and prepared copies of pictures. The next request with the same beginning or the same picture is then answered sooner. We call all of this the prompt cache.</p>
+                    <ul>
+                        <li><strong>Where it is:</strong> in the memory of the machine that runs the model. We don't write it to disk, logs or backups.</li>
+                        <li><strong>How long it stays:</strong> there is no fixed time. Older entries are dropped when room is needed, and all of it is gone when the model server restarts.</li>
+                        <li><strong>Who can reuse it:</strong> any later request that begins with exactly the same text or holds the same picture, also from another customer. Reuse doesn't put one customer's text into another customer's answer. But a faster answer, or the number of cached tokens, can show that somebody sent the same beginning before.</li>
+                    </ul>
+                    <p>We don't count this cache as data retention, because we don't write it to storage. We don't use it for anything else.</p>
+                </section>
+                <section id="training" aria-labelledby="training-title">
+                    <h2 id="training-title">No training</h2>
+                    <p>We don't use request content to train, fine-tune or test any model.</p>
+                </section>
+                <section id="disclosure" aria-labelledby="disclosure-title">
+                    <h2 id="disclosure-title">No disclosure</h2>
+                    <p>We don't sell request content. The answer goes back to OpenRouter, which delivers it to you. We give request content to nobody else, except that it is processed in the memory of the machines listed under <a href="#where">Where requests go</a>, where the prompt cache stays too.</p>
+                </section>
+                <section id="metadata" aria-labelledby="metadata-title">
+                    <h2 id="metadata-title">What we keep</h2>
+                    <p>For each request we record metadata:</p>
+                    <ul>
+                        <li>the time, the model and how long the answer took;</li>
+                        <li>the number of tokens read, read from the cache and written;</li>
+                        <li>the size of the request and of the answer, and the status code;</li>
+                        <li>which machine answered;</li>
+                        <li>how many answers the conversation already had, how we routed the request and how it ended.</li>
+                    </ul>
+                    <p>To send the next request of a conversation to the same machine, our gateway also holds two things in memory for some hours: the session identifier, if the request has one, and a one-way hash of the first messages. We may keep a short piece of a hash made from one of them with the metadata.</p>
+                    <p>We use this to bill OpenRouter, to run the service and to find faults and abuse. OpenRouter receives a monthly invoice with a usage report. The report holds counts, never request content.</p>
+                    <p>We keep the metadata of each request for a limited time and then delete it. We state the period here before the API opens. We keep invoices and monthly usage reports for as long as Canadian tax law requires, usually six years after the end of the tax year.</p>
+                </section>
+                <section id="where" aria-labelledby="where-title">
+                    <h2 id="where-title">Where requests go</h2>
+                    <p>You send a request to OpenRouter. OpenRouter sends it to our gateway, and the gateway sends it to a machine that runs the model. The answer takes the same way back. The connections to our gateway and from there to the model are encrypted.</p>
+                    <div class="table-wrap">
+                    <table>
+                        <thead><tr><th scope="col">Company</th><th scope="col">What it does</th><th scope="col">Name and country</th><th scope="col">Access to request content</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Gateway host</th><td data-label="What it does">Hosts our gateway, which checks requests and passes them on</td><td data-label="Name and country">Named here before the API opens</td><td data-label="Access to request content">Yes, while a request passes through its machine</td></tr>
+                            <tr><th scope="row">GPU provider</th><td data-label="What it does">Provides the GPU machines that run the model</td><td data-label="Name and country">Named here before the API opens</td><td data-label="Access to request content">Yes, in memory while a request is processed, and the prompt cache</td></tr>
+                        </tbody>
+                    </table>
+                    </div>
+                    <p>We update this list before another company starts to handle request content.</p>
+                    <p>OpenRouter handles your request under its own <a href="https://openrouter.ai/privacy">privacy policy</a>, not under this page.</p>
+                </section>
+                <section id="contact" aria-labelledby="contact-title">
+                    <h2 id="contact-title">Changes and contact</h2>
+                    <p>If we change how we handle request content, we change this page first and give it a new date.</p>
+                    <p>Questions about this page and security reports: <a href="mailto:J.Yang@vexorium.net">J.Yang@vexorium.net</a>.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer-inner">
+            <nav aria-label="Footer">
+                <a href="./">Home</a>
+                <a href="./#research">Research</a>
+                <a href="./kaggle-autoresearch.html">Kaggle story</a>
+                <a href="./overview.html">Overview</a>
+                <a href="./inference.html">Inference API</a>
+                <a href="./data-policy.html" aria-current="page">Data policy</a>
+                <a href="./privacy-policy.html">Privacy</a>
+                <a href="./terms-of-service.html">Terms</a>
+                <a href="mailto:J.Yang@vexorium.net">Contact</a>
+            </nav>
+            <p>&copy; 2026 Vexorium Technologies Inc. The future, empowered.</p>
+        </div>
+    </footer>
+    <script src="./site.js"></script>
+</body>
+</html>

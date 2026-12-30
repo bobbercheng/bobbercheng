@@ -13,9 +13,8 @@
     <meta property="og:image" content="https://www.vexorium.net/vexorium-logo.png">
     <meta name="twitter:card" content="summary">
     <link rel="icon" type="image/png" href="./vexorium-logo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..700&family=Exo+2:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preload" href="./fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./site.css">
     <style>
         :root {
@@ -368,11 +367,11 @@
                     <h2 id="s3">Traction</h2>
                 </div>
                 <div class="slide-body">
-                    <p class="lead">#1 on the open-source LLM track of the Lean Refactor Arena's final benchmark (provisional, pending organizer reproduction).</p>
+                    <p class="lead">Runner-up on the open-source LLM track of the Lean Refactor Arena, with the top score on that track's public leaderboard.</p>
                     <div class="metrics" role="list">
                         <div class="metric" role="listitem">
                             <div class="value">82.55%</div>
-                            <div class="label">Combined score, ranked #1 of 13 (entry "Vexorium")</div>
+                            <div class="label">Combined score, the highest of 13 on the open-source track's public leaderboard (entry "Vexorium")</div>
                         </div>
                         <div class="metric" role="listitem">
                             <div class="value">65.6%</div>
@@ -387,11 +386,10 @@
                             <div class="label">Of proofs compile on every listed Lean version</div>
                         </div>
                     </div>
-                    <p class="muted">As of November 5, 2026, on the 60 final benchmark problems, drawn from Strata, PhysLib, CSLib, ArkLib, LeanPool
-                        and PutnamBench. The Arena is the competition of the AI for Verifiable Coding (VeriCodeGen) workshop at NeurIPS 2026. Proof
-                        and code submissions closed November 3, and winners are announced November 22. The ranking is provisional: organizers will
-                        re-run the top entries, and an entry that cannot be reproduced within the track's limits (at most 4× A100 80 GB GPUs and
-                        48 hours for the full benchmark) can be removed from the ranking.</p>
+                    <p class="muted">Leaderboard figures as of December 30, 2026, on the 60 final benchmark problems, drawn from Strata, PhysLib, CSLib, ArkLib, LeanPool
+                        and PutnamBench. The Arena is the competition of the AI for Verifiable Coding (VeriCodeGen) workshop at NeurIPS 2026. The
+                        organizers announced the final results on November 22, 2026: EPFL-LARA won the track and Vexorium is runner-up. The
+                        final placing doesn't follow the leaderboard order.</p>
                     <ul>
                         <li><strong>Research:</strong> "The Verification Gap: Auditing Proof Progress and Repair on IMO 2026", accepted at the
                             MATH-AI 2026 workshop at NeurIPS 2026.</li>
@@ -419,7 +417,7 @@
                         <li>Model calls are budgeted per problem.</li>
                         <li>The same harness runs frontier API models or self-hosted open-weight models, so the cost can be chosen per task.</li>
                     </ul>
-                    <p class="muted">Code, reproduction steps and our technical report will be published after the competition.</p>
+                    <p class="muted">Our code and reproduction steps are <a href="https://github.com/bobbercheng/lean-refactor-open">public on GitHub</a>, with a link to our technical report.</p>
                 </div>
             </section>
 
@@ -459,8 +457,8 @@
                 </div>
                 <div class="slide-body">
                     <ul>
-                        <li><strong>November 2026:</strong> Arena winners announced November 22, after organizers reproduce the top entries on the
-                            60-problem final benchmark; technical report and code release after the competition.</li>
+                        <li><strong>November 2026:</strong> runner-up on the open-source track of the Lean Refactor Arena;
+                            <a href="https://github.com/bobbercheng/lean-refactor-open">code</a> published, with a link to our technical report.</li>
                         <li><strong>December 2026:</strong> presenting the Verification Gap paper at the MATH-AI workshop, NeurIPS 2026.</li>
                         <li><strong>Next:</strong> pilots of the proof refactoring agent with teams that maintain Lean projects, and early access
                             to the market research agent.</li>
@@ -491,9 +489,13 @@
                 <a href="./#research">Research</a>
                 <a href="./kaggle-autoresearch.html">Kaggle story</a>
                 <a href="./overview.html">Overview</a>
+                <a href="./inference.html">Inference API</a>
+                <a href="./data-policy.html">Data policy</a>
+                <a href="./privacy-policy.html">Privacy</a>
+                <a href="./terms-of-service.html">Terms</a>
                 <a href="mailto:J.Yang@vexorium.net">Contact</a>
             </nav>
-            <p>&copy; 2026 Vexorium Technologies Inc. Leaderboard figures as of November 5, 2026.</p>
+            <p>&copy; 2026 Vexorium Technologies Inc. Leaderboard figures as of December 30, 2026.</p>
         </div>
     </footer>
 

@@ -6,9 +6,8 @@
     <title>Vexorium | Verified Lean Proof Refactoring</title>
     <meta name="description" content="Shorter Lean proofs. Every change checked. Explore Vexorium’s upcoming proof refactoring agent, public research results, and pilot opportunities.">
     <link rel="icon" type="image/png" href="./vexorium-logo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..700&family=Exo+2:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preload" href="./fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./site.css">
     <style>
         :root {
@@ -380,6 +379,7 @@
                 <ul class="page-nav-links">
                     <li><a href="#product">Product</a></li>
                     <li><a href="#results">Results</a></li>
+                    <li><a href="#inference">Inference</a></li>
                     <li><a href="#research">Research</a></li>
                     <li><a href="#work-with-us">Work with us</a></li>
                 </ul>
@@ -426,19 +426,33 @@
         <section id="results" class="section" aria-labelledby="results-title">
             <div class="container">
                 <div class="panel">
-                    <p class="kicker">Lean Refactor Arena · Final benchmark · Provisional</p>
-                    <h2 id="results-title" class="section-title">#1 on the open-source LLM track</h2>
-                    <p>Entry: Vexorium · 60 final benchmark problems · #1 of 13 on the leaderboard as of November 5, 2026</p>
+                    <p class="kicker">Lean Refactor Arena · NeurIPS 2026 workshop competition</p>
+                    <h2 id="results-title" class="section-title">Runner-up on the open-source LLM track, with the top leaderboard score</h2>
+                    <p>Entry: Vexorium · 60 final benchmark problems · Highest combined score of 13 on the track’s public leaderboard as of December 30, 2026</p>
                     <dl class="metrics">
-                        <div><dt>82.55%</dt><dd>Combined final benchmark score</dd></div>
+                        <div><dt>82.55%</dt><dd>Combined score on the public leaderboard</dd></div>
                         <div><dt>65.6%</dt><dd>Shorter proofs than the long references, on average</dd></div>
                         <div><dt>82.06%</dt><dd>Less checking work than the references, on average</dd></div>
                         <div><dt>100%</dt><dd>Of proofs compile on every listed Lean version</dd></div>
                     </dl>
-                    <p class="note">This ranking is provisional, not a final competition result. Organizers will re-run the top entries, and an entry that cannot be reproduced within the track’s limits (at most 4× A100 80 GB GPUs and 48 hours for the full benchmark) can be removed from the ranking. Winners are announced November 22, 2026.</p>
+                    <p class="note">The organizers announced the final results on November 22, 2026: EPFL-LARA won the track and Vexorium is runner-up. The final placing doesn’t follow the leaderboard order.</p>
                     <div class="actions">
                         <a class="button" href="https://huggingface.co/spaces/delta-lab-ai/lean-refactor-arena">View the Arena <span aria-hidden="true">&nbsp;↗</span></a>
                         <a class="button" href="./overview.html#traction">Results and methodology</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="inference" class="section" aria-labelledby="inference-title">
+            <div class="container">
+                <div class="panel">
+                    <p class="kicker">Inference API · In preparation</p>
+                    <h2 id="inference-title" class="section-title">Open-weight models with zero data retention</h2>
+                    <p>We are preparing an OpenAI-compatible API for open-weight models. We won’t store prompts or answers, and we won’t train on them.</p>
+                    <div class="actions">
+                        <a class="button" href="./inference.html">About the inference API</a>
+                        <a class="button" href="./data-policy.html">Data policy</a>
                     </div>
                 </div>
             </div>
@@ -518,6 +532,10 @@
                 <a href="#research">Research</a>
                 <a href="./kaggle-autoresearch.html">Kaggle story</a>
                 <a href="./overview.html">Overview</a>
+                <a href="./inference.html">Inference API</a>
+                <a href="./data-policy.html">Data policy</a>
+                <a href="./privacy-policy.html">Privacy</a>
+                <a href="./terms-of-service.html">Terms</a>
                 <a href="mailto:J.Yang@vexorium.net">Contact</a>
             </nav>
             <p>&copy; 2026 Vexorium Technologies Inc. The future, empowered.</p>

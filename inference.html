@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Inference API · Vexorium</title>
+    <meta name="description" content="An OpenAI-compatible API for open-weight models with zero data retention. In preparation.">
+    <link rel="canonical" href="https://www.vexorium.net/inference.html">
+    <link rel="icon" type="image/png" href="./vexorium-logo.png">
+    <link rel="preload" href="./fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./site.css">
+    <link rel="stylesheet" href="./legal.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container site-bar">
+            <a class="site-logo" href="./" aria-label="Vexorium home"><img class="site-logo-mark" src="./vexorium-mark.svg" alt="" width="36" height="36"><span class="site-logo-text">Vexorium</span></a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="./#research">Research</a>
+                <a href="./overview.html">Overview</a>
+                <a class="site-contact" href="mailto:J.Yang@vexorium.net">Contact<span class="site-contact-extra">&nbsp;us</span></a>
+            </nav>
+        </div>
+        <nav class="page-nav" aria-label="On this page">
+            <div class="container page-nav-inner">
+                <span class="page-nav-label">On this page</span>
+                <ul class="page-nav-links">
+                    <li><a href="#zero-retention">Zero retention</a></li>
+                    <li><a href="#api">The API</a></li>
+                    <li><a href="#models">Models</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a class="to-top" href="#top">Top <span aria-hidden="true">&nbsp;↑</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="legal">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="./">Home</a></li>
+                    <li><span aria-current="page">Inference API</span></li>
+                </ol>
+            </nav>
+            <h1>Inference API</h1>
+            <p class="intro">Open-weight models behind an OpenAI-compatible API, with zero data retention.</p>
+            <p class="effective">Vexorium Technologies Inc., Oakville, Ontario, Canada</p>
+            <p class="notice"><strong>In preparation.</strong> The service isn't open yet. This page describes what we are building.</p>
+            <div class="sheet">
+                <section id="zero-retention" aria-labelledby="zero-retention-title">
+                    <h2 id="zero-retention-title">Zero data retention</h2>
+                    <p><strong>We don't store your prompts or the answers.</strong> We process them in memory and discard them when the request ends.</p>
+                    <ul>
+                        <li>We don't log prompts or answers.</li>
+                        <li>We don't train on them.</li>
+                        <li>Only the prompt cache can stay longer, and it is in memory only too.</li>
+                    </ul>
+                    <p>The <a href="./data-policy.html">data policy</a> has the details, including what we do keep.</p>
+                </section>
+                <section id="api" aria-labelledby="api-title">
+                    <h2 id="api-title">The API</h2>
+                    <ul>
+                        <li><strong>OpenAI-compatible:</strong> tools and code written for the OpenAI API format can use it.</li>
+                        <li><strong>Through OpenRouter:</strong> we plan to offer the API there. Your account and payment are then with OpenRouter.</li>
+                    </ul>
+                </section>
+                <section id="models" aria-labelledby="models-title">
+                    <h2 id="models-title">Models</h2>
+                    <div class="table-wrap">
+                    <table>
+                        <thead><tr><th scope="col">Model</th><th scope="col">Made by</th><th scope="col">Reads</th><th scope="col">Status</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Muse Glimmer 1.5 (30B)</th><td data-label="Made by">Meta</td><td data-label="Reads">Text and pictures</td><td data-label="Status">Planned as our first model</td></tr>
+                        </tbody>
+                    </table>
+                    </div>
+                    <p>We name the exact version of each model here before the API opens. We aren't affiliated with Meta or OpenRouter.</p>
+                </section>
+                <section id="contact" aria-labelledby="contact-title">
+                    <h2 id="contact-title">Policies and contact</h2>
+                    <p>Read the <a href="./data-policy.html">data policy</a>, the <a href="./privacy-policy.html">privacy policy</a> and the <a href="./terms-of-service.html">terms of service</a>.</p>
+                    <p>Questions about the API: <a href="mailto:J.Yang@vexorium.net?subject=Inference%20API">J.Yang@vexorium.net</a>.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer-inner">
+            <nav aria-label="Footer">
+                <a href="./">Home</a>
+                <a href="./#research">Research</a>
+                <a href="./kaggle-autoresearch.html">Kaggle story</a>
+                <a href="./overview.html">Overview</a>
+                <a href="./inference.html" aria-current="page">Inference API</a>
+                <a href="./data-policy.html">Data policy</a>
+                <a href="./privacy-policy.html">Privacy</a>
+                <a href="./terms-of-service.html">Terms</a>
+                <a href="mailto:J.Yang@vexorium.net">Contact</a>
+            </nav>
+            <p>&copy; 2026 Vexorium Technologies Inc. The future, empowered.</p>
+        </div>
+    </footer>
+    <script src="./site.js"></script>
+</body>
+</html>
